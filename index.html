@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Login Page</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e90ff, #0033cc);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login-box {
+            background: white;
+            width: 350px;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            color: #1e90ff;
+        }
+
+        .input-group {
+            display: flex;
+            align-items: center;
+            background: #e6f0ff;
+            border-radius: 8px;
+            padding: 10px;
+            margin: 15px 0;
+        }
+
+        .input-group span {
+            margin-right: 10px;
+            font-size: 18px;
+        }
+
+        input {
+            border: none;
+            outline: none;
+            background: transparent;
+            width: 100%;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #1e90ff;
+            border: none;
+            color: white;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0b5ed7;
+        }
+
+        .register {
+            margin-top: 15px;
+        }
+
+        .register a {
+            color: #1e90ff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="login-box">
+    <h1>Selamat Datang !!</h1>
+    <p>Silahkan login terlebih dahulu</p>
+
+    <div class="input-group">
+        <span>👤</span>
+        <input type="text" placeholder="Masukan username">
+    </div>
+
+    <div class="input-group">
+        <span>🔒</span>
+        <input type="password" placeholder="Password">
+    </div>
+
+    <button>Login</button>
+
+    <div class="register">
+        Sudah memiliki akun? | <a href="#">Daftar</a>
+    </div>
+</div>
+
+</body>
+</html>
